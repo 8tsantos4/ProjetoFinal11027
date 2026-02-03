@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="bottom"
+    tools:context=".view.RegistoApp">
+
+    <ImageView
+        android:id="@+id/imgApp"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginHorizontal="25dp"
+        android:background="@drawable/draw1296"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="25dp"
+        android:text="Registo"
+        android:textSize="47sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail"
+        android:textSize="25sp"
+        android:layout_margin="25dp"
+        android:gravity="center"
+        android:id="@+id/txtEmailRegisto"
+        android:background="@android:drawable/editbox_background"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:textSize="25sp"
+        android:layout_margin="25dp"
+        android:gravity="center"
+        android:inputType="textPassword"
+        android:background="@android:drawable/editbox_background"
+        android:id="@+id/txtPassRegisto"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:textSize="25sp"
+        android:layout_margin="25dp"
+        android:gravity="center"
+        android:inputType="textPassword"
+        android:background="@android:drawable/editbox_background"
+        android:id="@+id/txtPassValidacao"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="25dp"
+        android:text="Registar"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:id="@+id/btnRegistarApp"/>
+
+    <ImageButton
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_marginBottom="15dp"
+        android:layout_marginEnd="25dp"
+        android:layout_gravity="right"
+        android:id="@+id/VoltarRegisto"
+        android:scaleType="centerInside"
+        android:src="@drawable/icons8retornar48"
+        android:background="@color/cardview_shadow_end_color"/>
+
+</LinearLayout>
